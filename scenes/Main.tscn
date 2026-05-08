@@ -8,4 +8,4 @@
 [node name="World01" parent="." instance=ExtResource("1_rvslj")]
 
 [node name="Player" parent="." instance=ExtResource("1_elqb8")]
-position = Vector2(2010, 533)
+position = Vector2(803, 426)
