@@ -1,3 +1,11 @@
-[gd_scene format=3 uid="uid://nixh440n2yyo"]
+[gd_scene load_steps=3 format=3 uid="uid://nixh440n2yyo"]
+
+[ext_resource type="PackedScene" uid="uid://cdqedxigemxec" path="res://scenes/Player.tscn" id="1_elqb8"]
+[ext_resource type="PackedScene" uid="uid://cx8yuiy25ag8j" path="res://scenes/world01.tscn" id="1_rvslj"]
 
 [node name="Node2D" type="Node2D"]
+
+[node name="World01" parent="." instance=ExtResource("1_rvslj")]
+
+[node name="Player" parent="." instance=ExtResource("1_elqb8")]
+position = Vector2(2010, 533)
