@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://ddgjg4ar0aupe"]
+
+[ext_resource type="Script" uid="uid://bre1k7m27jlfw" path="res://scripts/item_data.gd" id="1_hd0tb"]
+[ext_resource type="Texture2D" uid="uid://bm81o8yucnqcx" path="res://assets/box.png" id="1_s0g51"]
+
+[resource]
+script = ExtResource("1_hd0tb")
+id = "cigar"
+display_name = "infernal cigar"
+description = "A surprisingly intact cigar found in Avernus."
+icon = ExtResource("1_s0g51")
+item_type = "quest"
+stackable = false
+metadata/_custom_type_script = "uid://bre1k7m27jlfw"
