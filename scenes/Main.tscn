@@ -1,14 +1,46 @@
-[gd_scene load_steps=4 format=3 uid="uid://nixh440n2yyo"]
+[gd_scene load_steps=13 format=3 uid="uid://nixh440n2yyo"]
 
 [ext_resource type="PackedScene" uid="uid://cdqedxigemxec" path="res://scenes/Player.tscn" id="1_elqb8"]
+[ext_resource type="Script" uid="uid://cxv0at83uqaw3" path="res://scripts/main.gd" id="1_jlsqs"]
 [ext_resource type="PackedScene" uid="uid://cx8yuiy25ag8j" path="res://scenes/world01.tscn" id="1_rvslj"]
 [ext_resource type="PackedScene" uid="uid://c6pydq8uj8pu2" path="res://scenes/DialogueUI.tscn" id="3_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://c36fbohqjy320" path="res://scenes/InventoryUI.tscn" id="4_vcsgt"]
+[ext_resource type="PackedScene" uid="uid://1lis0oc3cbed" path="res://scenes/game_over_ui.tscn" id="5_c01mt"]
+[ext_resource type="Script" uid="uid://dty0d6j6w2p5o" path="res://scripts/quest_manager.gd" id="6_nxtc6"]
+[ext_resource type="PackedScene" uid="uid://xue7i6ydp558" path="res://scenes/Quest_ui.tscn" id="8_lhr70"]
+[ext_resource type="PackedScene" uid="uid://3u3icp4r5eu7" path="res://scenes/MainMenu.tscn" id="9_q8u5g"]
+[ext_resource type="PackedScene" uid="uid://dwjd1jex46awm" path="res://scenes/HealthUI.tscn" id="10_lhr70"]
+[ext_resource type="PackedScene" uid="uid://by7quls7np35d" path="res://scenes/PrototypeCompleteUI.tscn" id="11_wp0k4"]
+[ext_resource type="PackedScene" uid="uid://dfp71y5pg27ln" path="res://scenes/PauseMenuUI.tscn" id="12_bjd11"]
 
-[node name="Node2D" type="Node2D"]
+[node name="Main" type="Node2D"]
+script = ExtResource("1_jlsqs")
 
-[node name="World01" parent="." instance=ExtResource("1_rvslj")]
+[node name="CurrentWorld" type="Node2D" parent="."]
+
+[node name="World01" parent="CurrentWorld" instance=ExtResource("1_rvslj")]
+camera_limit_top = 0
+camera_limit_right = 2000
+camera_limit_bottom = 1200
 
 [node name="Player" parent="." instance=ExtResource("1_elqb8")]
 position = Vector2(803, 426)
 
 [node name="DialogueUi" parent="." instance=ExtResource("3_0bbpv")]
+
+[node name="InventoryUi" parent="." instance=ExtResource("4_vcsgt")]
+
+[node name="GameOverUi" parent="." instance=ExtResource("5_c01mt")]
+
+[node name="QuestManager" type="Node" parent="." groups=["quest_manager"]]
+script = ExtResource("6_nxtc6")
+
+[node name="QuestUI" parent="." instance=ExtResource("8_lhr70")]
+
+[node name="MainMenu" parent="." instance=ExtResource("9_q8u5g")]
+
+[node name="HealthUi" parent="." instance=ExtResource("10_lhr70")]
+
+[node name="PrototypeCompleteUi" parent="." groups=["prototype_complete_ui"] instance=ExtResource("11_wp0k4")]
+
+[node name="PauseMenuUI" parent="." instance=ExtResource("12_bjd11")]

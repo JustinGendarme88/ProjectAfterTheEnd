@@ -1,0 +1,42 @@
+[gd_scene load_steps=2 format=3 uid="uid://xue7i6ydp558"]
+
+[ext_resource type="Script" uid="uid://dkswpgdofob0" path="res://scripts/quest_ui.gd" id="1_20y5k"]
+
+[node name="QuestUI" type="CanvasLayer" groups=["quest_ui"]]
+script = ExtResource("1_20y5k")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 21.0
+offset_top = 102.0
+offset_right = 369.0
+offset_bottom = 298.0
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = -9.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Chargement..."
+autowrap_mode = 2
+
+[node name="JournalPanel" type="Panel" parent="."]
+offset_left = 384.0
+offset_top = 104.0
+offset_right = 884.0
+offset_bottom = 454.0
+size_flags_vertical = 3
+
+[node name="JournalLabel" type="Label" parent="JournalPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+autowrap_mode = 3

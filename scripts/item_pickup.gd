@@ -5,6 +5,10 @@ extends Area2D
 var player_in_range: bool = false
 
 func _ready() -> void:
+	if item_data and GameManager.has_item(item_data.id):
+		queue_free()
+		return
+
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
 

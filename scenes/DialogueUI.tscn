@@ -1,20 +1,17 @@
-[gd_scene load_steps=2 format=3 uid="uid://c6pydq8uj8pu2"]
+[gd_scene load_steps=3 format=3 uid="uid://c6pydq8uj8pu2"]
 
 [ext_resource type="Script" uid="uid://d1reia6s0i8" path="res://scripts/dialogue_ui.gd" id="1_0qyo7"]
+[ext_resource type="AudioStream" uid="uid://d3wmt62ahh5sq" path="res://audio/sfx/dialogue/text.mp3" id="2_7d2kc"]
 
 [node name="DialogueUi" type="CanvasLayer" groups=["dialogue_ui"]]
 script = ExtResource("1_0qyo7")
 
 [node name="Panel" type="Panel" parent="."]
-custom_minimum_size = Vector2(0, 150)
-anchors_preset = -1
-anchor_left = 0.0355903
+custom_minimum_size = Vector2(800, 180)
+anchors_preset = 12
 anchor_top = 1.0
-anchor_right = 0.970486
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -20.0
-offset_top = -40.0
-offset_right = 20.0
 grow_horizontal = 2
 grow_vertical = 0
 metadata/_edit_use_anchors_ = true
@@ -28,3 +25,22 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Dialogue Test"
 autowrap_mode = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="Panel"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChoiceButton1" type="Button" parent="Panel/ChoicesContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="ChoiceButton2" type="Button" parent="Panel/ChoicesContainer"]
+layout_mode = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_7d2kc")

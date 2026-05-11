@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3 uid="uid://dwjd1jex46awm"]
+
+[ext_resource type="Script" uid="uid://cbn0u0j4dfjbs" path="res://scripts/health_ui.gd" id="1_7ok5m"]
+[ext_resource type="Texture2D" uid="uid://s6b72a2nk1iv" path="res://assets/emptyLifeBar.png" id="1_aqi5i"]
+[ext_resource type="Texture2D" uid="uid://djpblox6aiiaq" path="res://assets/fullLifeBar.png" id="2_7ok5m"]
+
+[node name="HealthUi" type="CanvasLayer"]
+script = ExtResource("1_7ok5m")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 26.0
+offset_right = 134.0
+offset_bottom = 64.0
+scale = Vector2(5, 5)
+
+[node name="EmptyBar" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = -31.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_aqi5i")
+
+[node name="HealthBar" type="TextureProgressBar" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+fill_mode = 1
+texture_progress = ExtResource("2_7ok5m")

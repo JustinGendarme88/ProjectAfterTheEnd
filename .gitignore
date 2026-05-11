@@ -4,3 +4,9 @@
 .import/
 .export/
 .export_presets.cfg
+*.exe
+*.pck
+*.exe
+*.pck
+*.exe
+*.pck
